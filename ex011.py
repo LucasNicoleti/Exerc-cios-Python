@@ -1,0 +1,5 @@
+a = float(input('Qual a altura da sua parede?: '))
+l = float(input('Qual a largura da sua parede?: '))
+x = (a*l)
+t = (x/2)
+print('Sua parede tem {:.2f}m² e você precisará de {:.2f} litros de tinta para pintá-la'.format(x,t))

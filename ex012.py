@@ -1,0 +1,5 @@
+v = float(input('Digite o valor do produto que deseja: R$'))
+d =  float(input('Digite o valor do desconto: '))
+p = (v*(d/100))
+vd = (v-p)
+print('Seu produto custa R${:.2f}, e com o desconto de {:.0f}% aplicado ele custará R${:.2f}.'.format(v, d, vd))
